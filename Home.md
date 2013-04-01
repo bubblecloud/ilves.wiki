@@ -1,4 +1,4 @@
-# Site Kit Wiki
+Welcome to Site Kit Wiki.
 
 ## Demo
 
