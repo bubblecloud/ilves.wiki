@@ -1,5 +1,9 @@
 Welcome to Site Kit Wiki.
 
+## Features
+
+See: [Site Kit @ Vaadin Addon Directory](https://vaadin.com/directory#addon/site-kit)
+
 ## Demo
 
 Site Kit demo is running as console application on embedded jetty. This is useful configuration for for development as well because changed classes are reloaded project wide without application restart.
