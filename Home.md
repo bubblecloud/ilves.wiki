@@ -2,6 +2,8 @@ Welcome to Site Kit Wiki.
 
 ## Demo
 
+Site Kit demo is running as console application on embedded jetty. This is useful configuration for for development as well because changed classes are reloaded project wide without application restart.
+
 ### Public Demo Site
 
 Demo link: [http://mars.eelis.biz:8081/](http://mars.eelis.biz:8081/)
