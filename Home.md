@@ -4,8 +4,6 @@ Welcome to Site Kit Wiki.
 
 Demo link: [http://mars.eelis.biz:8081/](http://mars.eelis.biz:8081/)
 
-Demo administrator:
+Demo user name: "admin@admin.org"
 
-User name: "admin@admin.org"
-
-User password: "password"
+Demo user password: "password"
