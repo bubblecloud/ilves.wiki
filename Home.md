@@ -1,10 +1,6 @@
 Welcome to Site Kit Wiki.
 
-## Features
-
-See: [Site Kit @ Vaadin Addon Directory](https://vaadin.com/directory#addon/site-kit)
-
-## Adding to Maven Build
+## Features & Download & Maven & Forum
 
 See: [Site Kit @ Vaadin Addon Directory](https://vaadin.com/directory#addon/site-kit)
 
