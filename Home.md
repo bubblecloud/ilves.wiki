@@ -23,3 +23,5 @@ Demo user password: "password"
 You can demo locally by compiling the source with maven and executing:
 
 `java -jar vaadin-sitekit-example-bare-<version>.jar`
+
+With default options you need local postgresql database with user "site" and password "password".
