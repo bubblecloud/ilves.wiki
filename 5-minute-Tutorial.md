@@ -40,10 +40,9 @@ Run the main class and login to site with default credentials.
 
 ### 6. Write a page with custom Vaadin functionality
 
-In the main class create descriptor for the new page.
+In the main class create descriptor for the new page with your custom viewlet as content.
 ```
-// Describe feedback view.
-final ViewDescriptor customDescriptor = new ViewDescriptor("feedback", "Feedback", DefaultView.class);
-customDescriptor.setViewletClass("content", CustomViewlet.class);
-siteDescriptor.getViewDescriptors().add(customDescriptor);
+final ViewDescriptor myPageDescriptor = new ViewDescriptor("mypage", "Custom Title", DefaultView.class);
+myPageDescriptor.setViewletClass("content", CustomViewlet.class);
+siteDescriptor.getViewDescriptors().add(myPageDescriptor);
 ```
