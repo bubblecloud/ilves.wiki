@@ -8,5 +8,9 @@ src/test/java
 src/test/resources     
 ```
 
-* Create pom.xml to project root directory
+* Create pom.xml to project root directory. You can either use Vaadin archetypes and add database driver dependencies or copy the POM file from the below example.
 [[Example Site Maven POM]]
+
+* Add main class
+
+[[Example Site Main Class]]
