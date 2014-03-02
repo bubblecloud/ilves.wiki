@@ -1,6 +1,6 @@
 This tutorial describes how to get into hands on development within 5 minutes time with Vaadin Site Kit. The tutorial is based on embedded Jetty but you can apply it to Vaadin arcetypes by using `org.vaadin.addons.sitekit.site.DefaultSiteUI` as the UI implementation.
 
-### 1. Directory Structure
+### 1. Prepare project
 
 Create the standard maven directory structure your project root directory or create project using Vaadin maven archetype.
 
@@ -15,17 +15,17 @@ If you are not using archetype then create pom.xml to project root directory. Yo
 
 [[Example Site Maven POM]]
 
-### 3. Main Class
+### 3. Add main class
 
 Add main class from the following example:
 
 [Example Site Main Class](https://github.com/tlaukkan/vaadin-sitekit/blob/master/vaadin-sitekit/src/main/java/org/vaadin/addons/sitekit/example/ExampleSiteMain.java)
 
-### 4. Import to IDE
+### 4. Import project to IDE
 
 Import the project to the IDE of your choice.
 
-### 5. Run the Main Class
+### 5. Run the main class to verify that project is working
 
 Run the main class and login to site with default credentials.
 
