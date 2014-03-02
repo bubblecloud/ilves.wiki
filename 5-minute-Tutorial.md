@@ -2,7 +2,8 @@ This tutorial describes how to get into hands on development within 5 minutes ti
 
 ### 1. Directory Structure
 
-Create standard maven directory structure under project root directory
+Create the standard maven directory structure your project root directory or create project using Vaadin maven archetype.
+
 ```
 src/main/java
 src/main/resources
@@ -10,9 +11,7 @@ src/test/java
 src/test/resources     
 ```
 
-### 2. Maven POM
-
-Create pom.xml to project root directory. You can either use Vaadin archetypes and add database driver dependencies or copy the POM file from the following example:
+If you are not using archetype then create pom.xml to project root directory. You can copy the POM file from the following example:
 
 [[Example Site Maven POM]]
 
