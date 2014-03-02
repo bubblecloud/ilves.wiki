@@ -24,21 +24,25 @@ src/test/resources
 
 If you are not using archetype then create pom.xml to project root directory. You can copy the POM file from the following example:
 
-[[Example Site Maven POM]]
+[pom.xml](https://github.com/tlaukkan/vaadin-sitekit/blob/master/vaadin-sitekit-tutorial/pom.xml)
 
 Add configuration file to the project root:
 
-[site-ext.properties](https://github.com/tlaukkan/vaadin-sitekit/blob/master/vaadin-sitekit-example-postgresql/site-ext.properties)
+[site-ext.properties](https://github.com/tlaukkan/vaadin-sitekit/blob/master/vaadin-sitekit-tutorial/site-ext.properties)
 
 Add log4j.xml file to project root:
 
-[log4j.xml](https://github.com/tlaukkan/vaadin-sitekit/blob/master/vaadin-sitekit-example-postgresql/log4j.xml)
+[log4j.xml](https://github.com/tlaukkan/vaadin-sitekit/blob/master/vaadin-sitekit-tutorial/log4j.xml)
+
+Add localization file to resources folder:
+
+[custom-localization.properties](https://github.com/tlaukkan/vaadin-sitekit/blob/master/vaadin-sitekit-tutorial/src/main/resources/custom-localization.properties)
 
 ### 3. Add main class
 
 Add main class from the following example:
 
-[ExampleSiteMain.java](https://github.com/tlaukkan/vaadin-sitekit/blob/master/vaadin-sitekit/src/main/java/org/vaadin/addons/sitekit/example/ExampleSiteMain.java)
+[TutorialSiteMain.java](https://github.com/tlaukkan/vaadin-sitekit/blob/master/vaadin-sitekit-tutorial/src/main/java/sitekit/tutorial/TutorialSiteMain.java)
 
 ### 4. Import project to IDE
 
