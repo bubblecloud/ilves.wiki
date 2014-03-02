@@ -2,8 +2,8 @@ This tutorial describes how to get into hands on development within 5 minutes ti
 
 ### Prepare database
 
-* Install database software.
-* Create database with owner "site" and password "password"
+* Install PostgreSQL (or MySQL) database software.
+* Create database with owner "site" and password "password".
 
 ### Prepare project
 
