@@ -58,16 +58,21 @@ Write a custom viewlet to contain your custom Vaadin functionality. Viewlets are
 
 Example viewlet:
 
-[ImageViewlet.java](https://github.com/tlaukkan/vaadin-sitekit/blob/master/vaadin-sitekit/src/main/java/org/vaadin/addons/sitekit/viewlet/anonymous/ImageViewlet.java)
+[HelloWorldViewlet.java](https://github.com/tlaukkan/vaadin-sitekit/blob/master/vaadin-sitekit-tutorial/src/main/java/sitekit/tutorial/HelloWorldViewlet.java)
 
 In the main class create descriptor for the new page with your custom viewlet as content.
 ```
 final ViewDescriptor myPageDescriptor = new ViewDescriptor("mypage", "Custom Title", DefaultView.class);
-myPageDescriptor.setViewletClass("content", CustomViewlet.class);
+myPageDescriptor.setViewletClass("content", HelloWorldViewlet.class);
 siteDescriptor.getViewDescriptors().add(myPageDescriptor);
 ```
 
 In the main class add your custom page to navigation:
 ```
 navigationVersion.addRootPage(0, "feedback");
+```
+
+In the main class add your custom localization properties to localization providers list:
+```
+DefaultSiteUI.setLocalizationProvider(new LocalizationProviderBundleImpl(LOCALIZATION_BUNDLE, "custom-localization"));
 ```
