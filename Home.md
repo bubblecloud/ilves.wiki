@@ -8,8 +8,8 @@ Welcome to Site Kit Wiki.
 * Password: "password"
 
 # Documentation
-* [5 minute Tutorial]
-* [Developer Guide]
+* [[5 minute Tutorial]]
+* [[Developer Guide]]
 
 # Links
 * [Site Kit @ Vaadin Addon Directory](https://vaadin.com/directory#addon/site-kit)
