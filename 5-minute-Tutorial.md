@@ -7,7 +7,13 @@ This tutorial describes how to get into hands on development within 5 minutes ti
 
 ### 1. Prepare project
 
-Create the standard maven directory structure your project root directory or create project using Vaadin maven archetype.
+Prepare project by choosing from the following options:
+
+1. Checkout vaadin-sitekit-tutorial project from git.
+2. Use existing or archetype created Vaadin maven project and copy from example pom the missing parts.
+3. Create new project as follows:
+
+Create the standard maven directory structure your project root directory.
 
 ```
 src/main/java
