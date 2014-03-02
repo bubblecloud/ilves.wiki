@@ -40,6 +40,10 @@ Run the main class and login to site with default credentials.
 
 ### 6. Write a page with custom Vaadin functionality
 
+Create a custom viewlet to your custom Vaadin functionality. For example:
+
+[ImageViewlet.java](https://github.com/tlaukkan/vaadin-sitekit/blob/master/vaadin-sitekit/src/main/java/org/vaadin/addons/sitekit/viewlet/anonymous/ImageViewlet.java)
+
 In the main class create descriptor for the new page with your custom viewlet as content.
 ```
 final ViewDescriptor myPageDescriptor = new ViewDescriptor("mypage", "Custom Title", DefaultView.class);
