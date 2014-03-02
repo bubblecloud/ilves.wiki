@@ -52,3 +52,8 @@ final ViewDescriptor myPageDescriptor = new ViewDescriptor("mypage", "Custom Tit
 myPageDescriptor.setViewletClass("content", CustomViewlet.class);
 siteDescriptor.getViewDescriptors().add(myPageDescriptor);
 ```
+
+In the main class add your custom page to navigation:
+```
+navigationVersion.addRootPage(0, "feedback");
+```
