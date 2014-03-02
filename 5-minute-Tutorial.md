@@ -1,5 +1,10 @@
 This tutorial describes how to get into hands on development within 5 minutes time with Vaadin Site Kit. The tutorial is based on embedded Jetty but you can apply it to Vaadin arcetypes by using `org.vaadin.addons.sitekit.site.DefaultSiteUI` as the UI implementation.
 
+### 0. Prepare database
+
+* Install database software.
+* Create database with owner "site" and password "password"
+
 ### 1. Prepare project
 
 Create the standard maven directory structure your project root directory or create project using Vaadin maven archetype.
@@ -15,11 +20,15 @@ If you are not using archetype then create pom.xml to project root directory. Yo
 
 [[Example Site Maven POM]]
 
+Add configuration file to the project root:
+
+[site-ext.properties](https://github.com/tlaukkan/vaadin-sitekit/blob/master/vaadin-sitekit-example-postgresql/site-ext.properties)
+
 ### 3. Add main class
 
 Add main class from the following example:
 
-[Example Site Main Class](https://github.com/tlaukkan/vaadin-sitekit/blob/master/vaadin-sitekit/src/main/java/org/vaadin/addons/sitekit/example/ExampleSiteMain.java)
+[ExampleSiteMain.java](https://github.com/tlaukkan/vaadin-sitekit/blob/master/vaadin-sitekit/src/main/java/org/vaadin/addons/sitekit/example/ExampleSiteMain.java)
 
 ### 4. Import project to IDE
 
@@ -30,7 +39,6 @@ Import the project to the IDE of your choice.
 Run the main class and login to site with default credentials.
 
 ### 6. Write a page with custom Vaadin functionality
-
 
 In the main class create descriptor for the new page.
 ```
