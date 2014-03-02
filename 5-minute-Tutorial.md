@@ -1,4 +1,4 @@
-This tutorial describes how to get into hands on development within 5 minutes time with Vaadin Site Kit. The tutorial utilizes Embedded Jetty as it provides fast development cycle.
+This tutorial describes how to get into hands on development within 5 minutes time with Vaadin Site Kit. The tutorial is based on embedded Jetty but you can apply it to Vaadin arcetypes by using `org.vaadin.addons.sitekit.site.DefaultSiteUI` as the UI implementation.
 
 ### 1. Directory Structure
 
