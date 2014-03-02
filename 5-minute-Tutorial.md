@@ -28,3 +28,14 @@ Import the project to the IDE of your choice.
 ### 5. Run the Main Class
 
 Run the main class and login to site with default credentials.
+
+### 6. Write a page with custom Vaadin functionality
+
+
+In the main class create descriptor for the new page.
+```
+// Describe feedback view.
+final ViewDescriptor customDescriptor = new ViewDescriptor("feedback", "Feedback", DefaultView.class);
+customDescriptor.setViewletClass("content", CustomViewlet.class);
+siteDescriptor.getViewDescriptors().add(customDescriptor);
+```
