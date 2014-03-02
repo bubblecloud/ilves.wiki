@@ -1,11 +1,11 @@
 This tutorial describes how to get into hands on development within 5 minutes time with Vaadin Site Kit. The tutorial is based on embedded Jetty but you can apply it to Vaadin arcetypes by using `org.vaadin.addons.sitekit.site.DefaultSiteUI` as the Vaadin UI implementation.
 
-### 0. Prepare database
+### Prepare database
 
 * Install database software.
 * Create database with owner "site" and password "password"
 
-### 1. Prepare project
+### Prepare project
 
 Prepare project by choosing from the following options:
 
@@ -38,21 +38,19 @@ Add localization file to resources folder:
 
 [custom-localization.properties](https://github.com/tlaukkan/vaadin-sitekit/blob/master/vaadin-sitekit-tutorial/src/main/resources/custom-localization.properties)
 
-### 3. Add main class
-
 Add main class from the following example:
 
 [TutorialSiteMain.java](https://github.com/tlaukkan/vaadin-sitekit/blob/master/vaadin-sitekit-tutorial/src/main/java/sitekit/tutorial/TutorialSiteMain.java)
 
-### 4. Import project to IDE
+### Import project to IDE
 
 Import the project to the IDE of your choice.
 
-### 5. Run the main class to verify that project is working
+### Run the main class to verify that project is working
 
 Run the main class and login to site with default credentials.
 
-### 6. Write a page with custom Vaadin functionality
+### Write a page with custom Vaadin functionality
 
 Write a custom viewlet to contain your custom Vaadin functionality. Viewlets are inherited from AbstractViewlet which in turn extends CustomComponent.
 
