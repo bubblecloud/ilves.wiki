@@ -22,4 +22,4 @@ Create pom.xml to project root directory. You can either use Vaadin archetypes a
 
 Add main class from the following example:
 
-[[Example Site Main Class]]
+[Example Site Main Class](https://github.com/tlaukkan/vaadin-sitekit/blob/master/vaadin-sitekit/src/main/java/org/vaadin/addons/sitekit/example/ExampleSiteMain.java)
