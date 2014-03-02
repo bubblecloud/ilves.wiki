@@ -25,6 +25,7 @@ Add configuration file to the project root:
 [site-ext.properties](https://github.com/tlaukkan/vaadin-sitekit/blob/master/vaadin-sitekit-example-postgresql/site-ext.properties)
 
 Add log4j.xml file to project root:
+
 [log4j.xml](https://github.com/tlaukkan/vaadin-sitekit/blob/master/vaadin-sitekit-example-postgresql/log4j.xml)
 
 ### 3. Add main class
