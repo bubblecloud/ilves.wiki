@@ -54,7 +54,7 @@ Run the main class and login to site with default credentials.
 
 ### 6. Write a page with custom Vaadin functionality
 
-Write a custom viewlet to contain your custom Vaadin functionality. Viewlets are inherited from AbstractViewlet which in turn extends CustomComponent to add a couple of convenience methods.
+Write a custom viewlet to contain your custom Vaadin functionality. Viewlets are inherited from AbstractViewlet which in turn extends CustomComponent.
 
 Example viewlet:
 
