@@ -1,27 +1,22 @@
 Welcome to Site Kit Wiki.
 
-## Features & Download & Maven & Forum
+# Features & Download & Maven & Forum
 
 See: [Site Kit @ Vaadin Addon Directory](https://vaadin.com/directory#addon/site-kit)
 
-## Demo
+# Default Credentials
 
-Site Kit demo is running as console application on embedded jetty. This is useful configuration for for development as well because changed classes are reloaded project wide without application restart.
+Login: "admin@admin.org"
+Password: "password"
 
-### Public Demo Site
+# Development
 
-Demo link: [http://mars.eelis.biz:8081/](http://mars.eelis.biz:8081/)
+Site Kit example is running as console application on embedded jetty. This is recommended configuration for for development due to the fast development cycle it enables.
 
-### Demo Credentials
+5 minute Tutorial
 
-Demo user name: "admin@admin.org"
+## Source Code ##
 
-Demo user password: "password"
-
-### Local Demo
-
-You can demo locally by compiling the source with maven and executing:
-
-`java -jar vaadin-sitekit-example-bare-<version>.jar`
-
-With default options you need local postgresql database with user "site" and password "password".
+`
+git clone https://github.com/tlaukkan/vaadin-sitekit.git vaadin-sitekit
+`
