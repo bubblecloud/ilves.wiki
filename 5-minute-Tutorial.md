@@ -40,7 +40,9 @@ Run the main class and login to site with default credentials.
 
 ### 6. Write a page with custom Vaadin functionality
 
-Create a custom viewlet to your custom Vaadin functionality. For example:
+Write a custom viewlet to contain your custom Vaadin functionality. Viewlets are inherited from AbstractViewlet which in turn extends CustomComponent to add a couple of convenience methods.
+
+Example viewlet:
 
 [ImageViewlet.java](https://github.com/tlaukkan/vaadin-sitekit/blob/master/vaadin-sitekit/src/main/java/org/vaadin/addons/sitekit/viewlet/anonymous/ImageViewlet.java)
 
