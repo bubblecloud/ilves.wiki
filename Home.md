@@ -8,7 +8,7 @@ Welcome to Site Kit Wiki.
 * Password: "password"
 
 ## Documentation
-* [[5 minute Tutorial]]
+* [[5 Minute Tutorial]]
 * [[Developer Guide]]
 
 ## Links
