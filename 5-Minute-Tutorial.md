@@ -22,7 +22,7 @@ src/test/java
 src/test/resources     
 ```
 
-If you are not using archetype then create pom.xml to project root directory. You can copy the POM file from the following example:
+If you are not using archetype then create pom.xml to project root directory. You can copy the POM file from the following example. If you do not build snapshot yourself please update sitekit dependency to latest release version:
 
 [pom.xml](https://github.com/tlaukkan/vaadin-sitekit/blob/master/vaadin-sitekit-tutorial/pom.xml)
 
