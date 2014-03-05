@@ -10,7 +10,7 @@ Welcome to Site Kit Wiki.
 ## Documentation
 * [[5 Minute Tutorial]]
 * [[Developer Guide]]
-* [[Administrator Guide]]
+* [[Administrator Guides]]
 
 ## Links
 * [Site Kit @ Vaadin Addon Directory](https://vaadin.com/directory#addon/site-kit)
