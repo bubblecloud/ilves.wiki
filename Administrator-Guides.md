@@ -1,3 +1,3 @@
-This guide describes typical administration tasks:
+This page lists guides for administration tasks:
 
 * [[LDAP Configuration Guide]]
