@@ -8,3 +8,5 @@ To apply your own HTML template you need to write custom View implementation:
 
 You can also use other Vaadin layout classes than CustomLayout:
 * [FixedWidthView.java](https://github.com/tlaukkan/vaadin-sitekit/blob/master/vaadin-sitekit/src/main/java/org/vaadin/addons/sitekit/site/FixedWidthView.java)
+
+You can write your Vaadin functionality directly to View if you so wish and avoid Viewlet abstraction. This does mean that you need to have a base class for your view to share common page features like logos and navigation or alternatively replicate some boiler plate code to each view.
