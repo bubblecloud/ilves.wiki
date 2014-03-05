@@ -1,0 +1,1 @@
+This guide describes how to write Viewlets. Viewlet classes are extended from Vaadin CustomComponens. Viewlet objects can be placed be placed to SiteKit views (See [[5 Minute Tutorial). 
