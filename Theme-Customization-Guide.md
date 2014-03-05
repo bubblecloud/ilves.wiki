@@ -6,5 +6,5 @@ This guide describes how to customize the default site kit theme.
   * [Book of Vaadin / Themes] (https://vaadin.com/book/-/page/themes.html)
 3. You can override any images or add new images by placing them to the same directory structure as in the site kit theme.
  
-You can switch to your own theme by writing your own version of SiteKit default UI implementation:
+You can switch entirely to your own theme instead of customizing sitekit theme by writing your own version of SiteKit default UI implementation:
 * [DefaultSiteUI.java](https://github.com/tlaukkan/vaadin-sitekit/blob/master/vaadin-sitekit/src/main/java/org/vaadin/addons/sitekit/site/DefaultSiteUI.java)
