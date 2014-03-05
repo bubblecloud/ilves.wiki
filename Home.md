@@ -9,7 +9,7 @@ Welcome to Site Kit Wiki.
 
 ## Documentation
 * [[5 Minute Tutorial]]
-* [[Developer Guide]]
+* [[Developer Guides]]
 * [[Administrator Guides]]
 
 ## Links
