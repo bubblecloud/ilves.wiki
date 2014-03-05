@@ -1,8 +1,4 @@
-This guide describes how to write Viewlets.
-
-Viewlet programming is normal Vaadin component development. Viewlets have methods to access SiteKit specific features like viewlet specific configuration, localization and user roles.
-
-Viewlet classes inherit 'AbstractViewlet' class which extendeds Vaadin 'CustomComponent' class. Viewlet objects are placed to SiteKit views.
+This guide describes how to write Viewlets. Viewlet programming is normal Vaadin component development. Viewlets have methods to access SiteKit specific features like viewlet specific configuration, localization and user roles. Viewlet classes inherit 'AbstractViewlet' class which extendeds Vaadin 'CustomComponent' class. Viewlet objects are placed to SiteKit views.
 
 The viewlet configuration is set when defining viewlet descriptor for the view:
 
