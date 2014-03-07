@@ -18,7 +18,7 @@ master.setViewletClass("footer", CompanyFooterViewlet.class);
 viewDescriptors.add(master);
 ```
 
-Normal view descriptors describe which view specific Viewlets are placed on which location and their respective configurations:
+Normal view descriptors describe which view specific Viewlets are placed on which location and their respective configurations. In addition view descriptors define the roles which are allowed to access the view:
 
 ```
 final ViewDescriptor account = new ViewDescriptor("account", "Account", DefaultView.class);
