@@ -10,3 +10,9 @@ final NavigationVersion navigationVersion = siteDescriptor.getNavigation().getPr
 navigationVersion.addRootPage(0, "feedback");
 navigationVersion.setDefaultPageName("feedback");
 ```
+
+Navigation can be rendered by your own navigation Viewlet class or one of the following:
+
+* [https://github.com/tlaukkan/vaadin-sitekit/blob/master/vaadin-sitekit/src/main/java/org/vaadin/addons/sitekit/viewlet/anonymous/MenuNavigationViewlet.java](MenuNavigationViewlet.java) - Horizontal multi-level navigation.
+* [HorizontalNavigationViewlet.java](https://github.com/tlaukkan/vaadin-sitekit/blob/master/vaadin-sitekit/src/main/java/org/vaadin/addons/sitekit/viewlet/anonymous/HorizontalNavigationViewlet.java) - Horizontal Single Level Nagivation
+* [VerticalNavigationViewlet.java](https://github.com/tlaukkan/vaadin-sitekit/blob/master/vaadin-sitekit/src/main/java/org/vaadin/addons/sitekit/viewlet/anonymous/VerticalNavigationViewlet.java) - Vertical single level navigation.
