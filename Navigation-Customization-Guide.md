@@ -1,4 +1,4 @@
-Default navigation containing base site functionality is provided by:
+This guide describes how to change navigation hierarchy. Default navigation containing base site functionality is provided by:
 
 * [DefaultContentProvider.java](https://github.com/tlaukkan/vaadin-sitekit/blob/master/vaadin-sitekit/src/main/java/org/vaadin/addons/sitekit/site/DefaultContentProvider.java)
 
