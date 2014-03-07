@@ -1,5 +1,11 @@
 This guide describes how to change page content by defining master view and view descriptors.
 
+Default views containing base site functionality are provided by:
+
+* [DefaultContentProvider.java](https://github.com/tlaukkan/vaadin-sitekit/blob/master/vaadin-sitekit/src/main/java/org/vaadin/addons/sitekit/site/DefaultContentProvider.java)
+
+You can either write your own content provider or modify the content in main class or your own version of UI class.
+
 Master view descriptor describes what kind of Viewlets are placed on which location and their respective configurations:
 
 ```
