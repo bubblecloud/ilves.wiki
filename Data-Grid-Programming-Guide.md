@@ -17,3 +17,23 @@ SiteFields.add(Company.class, new FieldDescriptor("maxFailedLoginCount", "Max Fa
     TextField.class, new StringToIntegerConverter(), 50, null, Integer.class, null,
     false, true, false).addValidator(new IntegerRangeValidator("Invalid value", 1, 10)));
 ```
+
+The Grid is initialized as follows:
+
+```
+final List<FieldDescriptor> fieldDefinitions = SiteFields.getFieldDescriptors(Company.class);
+
+final List<FilterDescriptor> filterDefinitions = new ArrayList<FilterDescriptor>();
+filterDefinitions.add(new FilterDescriptor("companyName", "companyName", "Company Name", new TextField(), 101, "=", String.class, ""));
+
+entityContainer = new EntityContainer<Company>(entityManager, true, false, false, Company.class, 1000,
+        new String[] { "companyName" },
+        new boolean[] { false }, "companyId");
+for (final FieldDescriptor fieldDefinition : fieldDefinitions) {
+    entityContainer.addContainerProperty(fieldDefinition.getId(), fieldDefinition.getValueType(), fieldDefinition.getDefaultValue(),
+            fieldDefinition.isReadOnly(), fieldDefinition.isSortable());
+}
+
+final Table table = new Table();
+entityGrid = new Grid(table, entityContainer);
+```
