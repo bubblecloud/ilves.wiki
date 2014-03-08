@@ -6,3 +6,5 @@ This page lists guides for development tasks.
 * [[Content Customization Guide]] - Defining page content through view and master view descriptors.
 * [[Viewlet Programming Guide]] - Programming user interface components.
 * [[Flow Programming Guide]] - Programming page flows.
+* [[Data Grid Programming Guide]] - Programming advanced data grids.
+* [[Validating Editor Programming Guide]] - Programming user friendly forms.
