@@ -38,3 +38,9 @@ for (final FieldDescriptor fieldDefinition : fieldDefinitions) {
 final Table table = new Table();
 entityGrid = new Grid(table, entityContainer);
 ```
+
+The selected item in Grid can be accessed using getSelectedItemId method:
+
+```
+final Company entity = entityContainer.getEntity(entityGrid.getSelectedItemId());
+```
