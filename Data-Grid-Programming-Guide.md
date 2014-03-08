@@ -18,14 +18,18 @@ SiteFields.add(Company.class, new FieldDescriptor("maxFailedLoginCount", "Max Fa
     false, true, false).addValidator(new IntegerRangeValidator("Invalid value", 1, 10)));
 ```
 
+Describing filters is similar to fields:
+
+```
+final List<FilterDescriptor> filterDefinitions = new ArrayList<FilterDescriptor>();
+filterDefinitions.add(new FilterDescriptor("companyName", "companyName", "Company Name", new TextField(), 101, "=",
+       String.class, ""));
+```
+
 The Grid is initialized as follows:
 
 ```
 final List<FieldDescriptor> fieldDefinitions = SiteFields.getFieldDescriptors(Company.class);
-
-final List<FilterDescriptor> filterDefinitions = new ArrayList<FilterDescriptor>();
-filterDefinitions.add(new FilterDescriptor("companyName", "companyName", "Company Name", new TextField(), 101, "=",
-       String.class, ""));
 
 entityContainer = new EntityContainer<Company>(entityManager, true, false, false, Company.class, 1000,
        new String[] { "companyName" },
