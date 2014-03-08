@@ -17,3 +17,7 @@ This page lists guides for development tasks.
 * [[Flow Programming Guide]] - Programming page flows.
 * [[Grid Programming Guide]] - Programming advanced data grids.
 * [[Editor Programming Guide]] - Programming user friendly forms.
+
+## Database
+* [[Choosing Database]] - Choosing database software to use.
+* [[Extending Database]] - Extending database using Liquibase.
