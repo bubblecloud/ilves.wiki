@@ -22,4 +22,4 @@ Include the sitekit master change log to your master change log:
 
 Write your custom database change logs to add your schema changes.
 
-Avoid modifying directly sitekit tables. Aim to write extension tables if you need to add custom data to the  domain objects already present in Site Kit database model. 
+Avoid modifying directly tables created by Site Kit. Aim to write extension tables if you need to add custom data to the  domain objects already present in Site Kit database model. 
