@@ -2,7 +2,7 @@ This page lists guides for development tasks.
 
 ## Starting Project
 * [[5 Minute Tutorial]] - Creating Embedded Jetty maven project.
-* [[War Project Guide]] - Creating web application archive project. 
+* [[WAR Project Guide]] - Creating web application archive project. 
 
 ## Look and Feel
 * [[Theme Customization Guide]] - Changing look and feel on CSS level.
