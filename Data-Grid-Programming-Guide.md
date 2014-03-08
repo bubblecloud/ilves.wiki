@@ -51,3 +51,7 @@ The selected item in Grid can be accessed using getSelectedItemId method:
 ```
 final Company entity = entityContainer.getEntity(entityGrid.getSelectedItemId());
 ```
+
+Example grid usage:
+
+* [CompaniesFlowlet.java](https://github.com/tlaukkan/vaadin-sitekit/blob/master/vaadin-sitekit/src/main/java/org/vaadin/addons/sitekit/viewlet/administrator/company/CompaniesFlowlet.java)
