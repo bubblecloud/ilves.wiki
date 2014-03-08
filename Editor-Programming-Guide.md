@@ -9,32 +9,41 @@ groupEditor.setCaption("Group");
 ValidtingEditor does not include action buttons like 'Save' and 'Discard' but they are implemented separately:
 
 ```
-final Button addButton = getSite().getButton("add");
-childListButtonLayout.addComponent(addButton);
-addButton.addClickListener(new ClickListener() {
+saveButton = new Button("Save");
+saveButton.setImmediate(true);
+editorButtonLayout.addComponent(saveButton);
+saveButton.addListener(new ClickListener() {
     /** Serial version UID. */
     private static final long serialVersionUID = 1L;
 
     @Override
     public void buttonClick(final ClickEvent event) {
-        final GroupMember groupMember = new GroupMember();
-        groupMember.setGroup(entity);
-        groupMember.setCreated(new Date());
-        final GroupUserMemberFlowlet userGroupMemberFlowlet = getFlow().forward(GroupUserMemberFlowlet.class);
-        userGroupMemberFlowlet.edit(groupMember, true);
+        groupEditor.commit();
+        entityManager.getTransaction().begin();
+        try {
+            entity = entityManager.merge(entity);
+            entityManager.persist(entity);
+            entityManager.getTransaction().commit();
+            //entityManager.detach(entity);
+        } catch (final Throwable t) {
+            if (entityManager.getTransaction().isActive()) {
+                entityManager.getTransaction().rollback();
+            }
+            throw new RuntimeException("Failed to save entity: " + entity, t);
+        }
     }
 });
 
-final Button removeButton = getSite().getButton("remove");
-childListButtonLayout.addComponent(removeButton);
-removeButton.addClickListener(new ClickListener() {
+discardButton = new Button("Discard");
+discardButton.setImmediate(true);
+editorButtonLayout.addComponent(discardButton);
+discardButton.addListener(new ClickListener() {
     /** Serial version UID. */
     private static final long serialVersionUID = 1L;
 
     @Override
     public void buttonClick(final ClickEvent event) {
-        childContainer.removeItem(childGrid.getSelectedItemId());
-        childContainer.commit();
+        groupEditor.discard();
     }
 });
 ```
