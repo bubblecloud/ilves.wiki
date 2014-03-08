@@ -5,6 +5,8 @@ Site Kit page flow implementations contains two interfaces Flow and Flowlet. Flo
 * [Flow.java](https://github.com/tlaukkan/vaadin-sitekit/blob/master/vaadin-sitekit/src/main/java/org/vaadin/addons/sitekit/flow/Flow.java)
 * [Flowlet.java](https://github.com/tlaukkan/vaadin-sitekit/blob/master/vaadin-sitekit/src/main/java/org/vaadin/addons/sitekit/flow/Flowlet.java)
 
+## Flows
+
 The flow parent component defines the flowlets and root flowlet:
 ```
 /**
@@ -28,6 +30,8 @@ public final class CompanyFlowViewlet extends AbstractFlowViewlet {
 
 }
 ```
+
+## Flowlets
 
 In the flowlet code stepping deeper to flowlet tree can be executed by invoking forward method:
 
