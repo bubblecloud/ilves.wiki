@@ -1,4 +1,6 @@
-The difference to Embedded Jetty project is that instead of doing static initialization in main class you need to do that in ServletContextListener:
+Please refer to [[5 Minute Tutorial]] for general project dependencies and content. You can skip Embedded Jetty dependencies.
+
+The difference to Embedded Jetty project is that instead of doing static initialization in the main class you need to do that in ServletContextListener:
 
 ```
 // Configure logging.
