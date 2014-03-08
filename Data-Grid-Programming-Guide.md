@@ -19,18 +19,14 @@ SiteFields.add(Company.class, new FieldDescriptor("maxFailedLoginCount", "Max Fa
 ```
 
 Describing filters is similar to fields:
-
 ```
 final List<FilterDescriptor> filterDefinitions = new ArrayList<FilterDescriptor>();
 filterDefinitions.add(new FilterDescriptor("companyName", "companyName", "Company Name", new TextField(), 101, "=",
        String.class, ""));
 ```
 
-The Grid is initialized as follows:
-
+Entity container properties can be initialized using field descriptors as well:
 ```
-final List<FieldDescriptor> fieldDefinitions = SiteFields.getFieldDescriptors(Company.class);
-
 entityContainer = new EntityContainer<Company>(entityManager, true, false, false, Company.class, 1000,
        new String[] { "companyName" },
        new boolean[] { false }, "companyId");
@@ -38,9 +34,16 @@ for (final FieldDescriptor fieldDefinition : fieldDefinitions) {
        entityContainer.addContainerProperty(fieldDefinition.getId(), fieldDefinition.getValueType(), 
        fieldDefinition.getDefaultValue(), fieldDefinition.isReadOnly(), fieldDefinition.isSortable());
 }
+```
+
+The Grid is initialized as follows:
+```
+final List<FieldDescriptor> fieldDefinitions = SiteFields.getFieldDescriptors(Company.class);
 
 final Table table = new Table();
 entityGrid = new Grid(table, entityContainer);
+entityGrid.setFields(fieldDefinitions);
+entityGrid.setFilters(filterDefinitions);
 ```
 
 The selected item in Grid can be accessed using getSelectedItemId method:
