@@ -42,7 +42,7 @@ for (final FieldDescriptor fieldDefinition : fieldDefinitions) {
 }
 ```
 
-## Initializing the Grid
+## Initializing Grid
 
 The Grid is initialized as follows:
 ```
