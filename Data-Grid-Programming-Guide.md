@@ -10,3 +10,11 @@ feedbackFieldSetDescriptor.setVisibleFieldIds(new String[]{
    });
 FieldSetDescriptorRegister.registerFieldSetDescriptor("feedback", feedbackFieldSetDescriptor);
 ```
+
+Alternatively FieldDescriptors can be defined explicitely:
+
+```
+SiteFields.add(Company.class, new FieldDescriptor("maxFailedLoginCount", "Max Failed Logins",
+    TextField.class, new StringToIntegerConverter(), 50, null, Integer.class, null,
+    false, true, false).addValidator(new IntegerRangeValidator("Invalid value", 1, 10)));
+```
