@@ -16,7 +16,7 @@ This page lists guides for development tasks.
 * [[Viewlet Programming Guide]] - Programming user interface components.
 * [[Flow Programming Guide]] - Programming page flows.
 * [[Grid Programming Guide]] - Programming advanced data grids.
-* [[Editor Programming Guide]] - Programming user friendly forms.
+* [[Form Programming Guide]] - Programming user friendly forms.
 
 ## Database
 * [[Choosing Database]] - Choosing database software to use.
