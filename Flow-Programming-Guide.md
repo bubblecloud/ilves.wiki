@@ -42,3 +42,9 @@ getFlow().back();
 ```
 
 Parent Flow component provides user with back button and visualization of the path to current flowlet.
+
+Example implementations:
+
+* [CompanyFlowViewlet.java](https://github.com/tlaukkan/vaadin-sitekit/blob/master/vaadin-sitekit/src/main/java/org/vaadin/addons/sitekit/viewlet/administrator/company/CompanyFlowViewlet.java)
+* [CompaniesFlowlet.java](https://github.com/tlaukkan/vaadin-sitekit/blob/master/vaadin-sitekit/src/main/java/org/vaadin/addons/sitekit/viewlet/administrator/company/CompaniesFlowlet.java)
+* [CompanyFlowlet.java](https://github.com/tlaukkan/vaadin-sitekit/blob/master/vaadin-sitekit/src/main/java/org/vaadin/addons/sitekit/viewlet/administrator/company/CompanyFlowlet.java)
