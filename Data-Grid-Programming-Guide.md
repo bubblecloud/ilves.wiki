@@ -3,7 +3,6 @@ This guide describes how to use [Grid](https://github.com/tlaukkan/vaadin-siteki
 The basis for iewing data in both Grid and ValidatingEditor are Items containing Properties and respective list of FieldDescriptors. The field descriptors define how each property are viewed and edited. Easiest way of defining field descriptors for Java beans is to use FieldSetDescriptor:
 
 ```
-// Describe feedback view fields.
 final FieldSetDescriptor feedbackFieldSetDescriptor = new FieldSetDescriptor(Feedback.class);
 feedbackFieldSetDescriptor.setVisibleFieldIds(new String[]{
    "title", "description", "emailAddress", "firstName", "lastName", "organizationName", "organizationSize"
