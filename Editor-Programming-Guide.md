@@ -1,12 +1,41 @@
 This guide describes how to program user friendly forms using ValidatorEditor class. ValidatingEditor fields are created based on FieldDescriptors. See [[Grid Programming Guide]] for details about FieldDescriptors. 
 
+## Constructing Editor
+
 ValidatingEditor can be constructed by giving the constructor list of FieldDescriptors:
 ```
 groupEditor = new ValidatingEditor(SiteFields.getFieldDescriptors(Group.class));
 groupEditor.setCaption("Group");
 ```
 
-ValidtingEditor does not include action buttons like 'Save' and 'Discard' but they are implemented separately:
+## Editor State Listener
+
+Editor state changes can be listened to by implementing and registering ValidatingEditorStateListener:
+
+```
+groupEditor.addListener((ValidatingEditorStateListener) this);
+```
+
+```
+@Override
+public void editorStateChanged(final ValidatingEditor source) {
+    if (isDirty()) {
+        if (isValid()) {
+            saveButton.setEnabled(true);
+        } else {
+            saveButton.setEnabled(false);
+        }
+        discardButton.setEnabled(true);
+    } else {
+        saveButton.setEnabled(false);
+        discardButton.setEnabled(false);
+    }
+}
+```
+
+## Action Buttons
+
+ValidatingEditor does not include action buttons like 'Save' and 'Discard' but they are implemented separately:
 
 ```
 saveButton = new Button("Save");
@@ -46,29 +75,6 @@ discardButton.addListener(new ClickListener() {
         groupEditor.discard();
     }
 });
-```
-
-Editor state changes can be listened to by implementing and registering ValidatingEditorStateListener:
-
-```
-groupEditor.addListener((ValidatingEditorStateListener) this);
-```
-
-```
-@Override
-public void editorStateChanged(final ValidatingEditor source) {
-    if (isDirty()) {
-        if (isValid()) {
-            saveButton.setEnabled(true);
-        } else {
-            saveButton.setEnabled(false);
-        }
-        discardButton.setEnabled(true);
-    } else {
-        saveButton.setEnabled(false);
-        discardButton.setEnabled(false);
-    }
-}
 ```
 
 ## Examples
