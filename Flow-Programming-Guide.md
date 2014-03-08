@@ -47,7 +47,9 @@ getFlow().back();
 
 Parent Flow component provides user with back button and visualization of the path to current flowlet.
 
-Example implementations:
+Flowet isDirty method can be used to signal the flow that user should not be allowed to move back from the view before saving or discarding changes.
+
+## Examples
 
 * [CompanyFlowViewlet.java](https://github.com/tlaukkan/vaadin-sitekit/blob/master/vaadin-sitekit/src/main/java/org/vaadin/addons/sitekit/viewlet/administrator/company/CompanyFlowViewlet.java)
 * [CompaniesFlowlet.java](https://github.com/tlaukkan/vaadin-sitekit/blob/master/vaadin-sitekit/src/main/java/org/vaadin/addons/sitekit/viewlet/administrator/company/CompaniesFlowlet.java)
