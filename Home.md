@@ -1,6 +1,6 @@
 ## Welcome to Ilves Wiki
 
-Ilves enables lean Java web development.
+Ilves enables lean Java web development. See: [[5 Minute Tutorial]].
 
 Ilves accomplishes this by removing separate web servers, slow code/build/deploy cycles and complicated development frameworks from the equation.
 
