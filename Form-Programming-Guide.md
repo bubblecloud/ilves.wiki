@@ -79,4 +79,4 @@ discardButton.addListener(new ClickListener() {
 
 ## Examples
 
-* [GroupFlowlet.java](https://github.com/tlaukkan/vaadin-sitekit/blob/master/vaadin-sitekit/src/main/java/org/vaadin/addons/sitekit/viewlet/administrator/group/GroupFlowlet.java)
+* [GroupFlowlet.java](https://github.com/bubblecloud/ilves/blob/master/ilves-vaadin/src/main/java/org/vaadin/addons/sitekit/viewlet/administrator/group/GroupFlowlet.java)
