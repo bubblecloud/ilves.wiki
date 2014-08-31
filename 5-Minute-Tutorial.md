@@ -2,30 +2,30 @@ This tutorial describes how to get into hands on development within 5 minutes ti
 
 The tutorial is based on embedded Jetty but you can apply it to Vaadin arcetypes by using `org.vaadin.addons.sitekit.site.DefaultSiteUI` as the Vaadin UI implementation. See: [[WAR Project Guide]]
 
-## Prepare database (Optional)
+## Prepare Database (Optional)
 
 * Install PostgreSQL (or MySQL) database software if you prefer them instead of HSQL.
 * Create database with owner "site" and password "password".
 
-## Prepare project
-
-Prepare project by cloning seed and configuring.
-
-1. Checkout ilves-seed project from git.
+## Clone
 
 'git clone https://github.com/bubblecloud/ilves-seed.git'
 
-2. Edit configuration file in the project root and choose configuration for your preferred database.
+## Configure
 
-## Import Project to IDE
+Edit configuration file in the project root and choose configuration for your preferred database:
+
+'site-ext.properties'
+
+## Import
 
 Import the project to the IDE as maven project by choosing the pom.xml in the root folder.
 
-## Verify Project Import
+## Verify
 
 Run the src/main/java/org/bubblecloud/ilves/Ilves.java and login to site with default credentials.
 
-## Start Developing
+## Develop
 
 1. Modify the custom viewlet class to contain your custom Vaadin functionality:
 
