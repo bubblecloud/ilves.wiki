@@ -1,4 +1,4 @@
-This tutorial describes how to get into hands on development within 5 minutes time with Ilves.
+This tutorial describes how to get into development with Ilves in 5 minutes.
 
 The tutorial is based on embedded Jetty. For traditional WAR approach see: [[WAR Project Guide]]
 
