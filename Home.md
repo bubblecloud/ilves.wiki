@@ -16,10 +16,12 @@ If you have any questions or would like to participate in the project please sen
 
 ## Source Code
 Project source codes can be cloned with the following command:
+
 `git clone https://github.com/bubblecloud/ilves.git`
 
 ## Seed Project
 You can use the following seed project to start new Ilves project easily:
+
 `git clone https://github.com/bubblecloud/ilves-seed.git`
 
 ## Default Credentials
