@@ -31,6 +31,9 @@ Run the main class from the IDE and login to site with default credentials.
 
 `src/main/java/org/bubblecloud/ilves/Ilves.java`
 
+* Login: "admin@admin.org"
+* Password: "password"
+
 ## Develop
 
 1. Modify the custom viewlet class to contain your custom Vaadin functionality:
