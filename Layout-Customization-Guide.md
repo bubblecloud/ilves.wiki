@@ -1,6 +1,6 @@
 This guide describes how page layouts can be customized. Ilves renders HTML pages based on Vaadin View implementations. You can write your own Jade template for DefaultView under `src/main/resources/VAADIN/themes/ilves/layouts` like this:
 
-* [default.html](https://github.com/bubblecloud/ilves/blob/master/ilves-vaadin/src/main/resources/VAADIN/themes/ilves/layouts/default.html)
+* [default.jade](https://github.com/bubblecloud/ilves/blob/master/ilves-vaadin/src/main/resources/VAADIN/themes/ilves/layouts/default.jade)
 
 To apply your own HTML template you need to write custom View implementation by extending DefaultView:
 
