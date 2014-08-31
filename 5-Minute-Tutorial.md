@@ -1,8 +1,6 @@
 This tutorial describes how to get into hands on development within 5 minutes time with Ilves.
 
-The tutorial is based on embedded Jetty but you can apply it to Vaadin arcetypes by using
-
-`org.vaadin.addons.sitekit.site.DefaultSiteUI` as the Vaadin UI implementation. See: [[WAR Project Guide]]
+The tutorial is based on embedded Jetty. For traditional WAR approach see: [[WAR Project Guide]]
 
 ## Prepare Database (Optional)
 
