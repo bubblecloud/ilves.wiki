@@ -1,4 +1,4 @@
-This guide describes how to use [Grid](https://github.com/tlaukkan/vaadin-sitekit/blob/master/vaadin-sitekit/src/main/java/org/vaadin/addons/sitekit/grid/Grid.java) class to program advanced data grids supporting filtering and formatting with minimal amount of boilerplate code.
+This guide describes how to use [Grid](https://github.com/bubblecloud/ilves/blob/master/ilves-vaadin/src/main/java/org/vaadin/addons/sitekit/grid/Grid.java) class to program advanced data grids supporting filtering and formatting with minimal amount of boilerplate code.
 
 # Field Descriptors
 
@@ -64,4 +64,4 @@ final Company entity = entityContainer.getEntity(entityGrid.getSelectedItemId())
 
 Example grid usage:
 
-* [CompaniesFlowlet.java](https://github.com/tlaukkan/vaadin-sitekit/blob/master/vaadin-sitekit/src/main/java/org/vaadin/addons/sitekit/viewlet/administrator/company/CompaniesFlowlet.java)
+* [CompaniesFlowlet.java](https://github.com/tlaukkan/bubblecloud/ilves/blob/master/ilves-vaadin/src/main/java/org/vaadin/addons/sitekit/viewlet/administrator/company/CompaniesFlowlet.java)
