@@ -9,7 +9,7 @@ The tutorial is based on embedded Jetty. For traditional WAR approach see: [[WAR
 
 ## Clone
 
-Clone the seed project either first via github under your own account or directly to your workstation with the following command:
+Clone the seed project either first via github to your own account or directly to your workstation with the following command:
 
 `git clone https://github.com/bubblecloud/ilves-seed.git`
 
