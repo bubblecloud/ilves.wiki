@@ -2,7 +2,7 @@ This guide describes how to change page content by defining master view and view
 
 Default views containing base site functionality are provided by:
 
-* [DefaultContentProvider.java](https://github.com/tlaukkan/vaadin-sitekit/blob/master/vaadin-sitekit/src/main/java/org/vaadin/addons/sitekit/site/DefaultContentProvider.java)
+* [DefaultContentProvider.java](https://github.com/bubblecloud/ilves/blob/master/ilves-vaadin/src/main/java/org/vaadin/addons/sitekit/site/DefaultContentProvider.java)
 
 You can either write your own content provider or modify the content in main class or your own version of UI class.
 
