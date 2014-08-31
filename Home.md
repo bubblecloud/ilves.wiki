@@ -1,4 +1,4 @@
-Welcome to Ilves Wiki.
+## Welcome to Ilves Wiki
 
 Ilves enables lean Java web development.
 
