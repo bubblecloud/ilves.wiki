@@ -1,5 +1,13 @@
 This guide describes how to program user friendly forms using ValidatorEditor class. ValidatingEditor fields are created based on FieldDescriptors. See [[Grid Programming Guide]] for details about FieldDescriptors. 
 
+## Accessing Database
+
+You can access database through JPA entity manager:
+
+```
+entityManager = getSite().getSiteContext().getObject(EntityManager.class);
+```
+
 ## Constructing Editor
 
 ValidatingEditor can be constructed by giving the constructor list of FieldDescriptors:
