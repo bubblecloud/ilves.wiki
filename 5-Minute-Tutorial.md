@@ -23,12 +23,20 @@ Import the project to the IDE as maven project by choosing the pom.xml in the ro
 
 Run the src/main/java/org/bubblecloud/ilves/Ilves.java and login to site with default credentials.
 
-### Write a page with custom Vaadin functionality
+### Modify the pre-made custom view with your own Vaadin functionality
 
-Modify the src/main/java/org/bubblecloud/ilves/CustomViewlet to contain your custom Vaadin functionality. Viewlets are inherited from AbstractViewlet which in turn extends CustomComponent.
+1. Modify the custom viewlet class to contain your custom Vaadin functionality:
 
-Modify src/main/resources/custom-localization.properties to add your own localization key value pairs for english.
+'src/main/java/org/bubblecloud/ilves/CustomViewlet'
 
-Modify src/main/resources/VAADIN/themes/ilves/layouts/custom.jade to change the layout of your custom view.
+2. Modify custom localization file to add your own localization key value pairs for english:
 
-In the src/main/java/org/bubblecloud/ilves/Ilves.java main class you can add more views and modify navigation.
+'src/main/resources/custom-localization.properties'
+
+3. Modify custom jade template to change the layout of your custom view:
+
+'src/main/resources/VAADIN/themes/ilves/layouts/custom.jade'
+
+4. Add more views and modify navigation in the Ilves main class:
+
+'src/main/java/org/bubblecloud/ilves/Ilves.java'
