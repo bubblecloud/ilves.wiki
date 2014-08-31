@@ -5,7 +5,7 @@ The tutorial is based on embedded Jetty. For traditional WAR approach see: [[WAR
 ## Database (Optional)
 
 * Install PostgreSQL (or MySQL) database software if you prefer them instead of HSQL.
-* Create database with owner "site" and password "password".
+* Create database with your chosen owner user name and password.
 
 ## Clone
 
