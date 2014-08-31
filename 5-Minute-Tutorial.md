@@ -9,6 +9,8 @@ The tutorial is based on embedded Jetty. For traditional WAR approach see: [[WAR
 
 ## Clone
 
+Clone the seed project either first via github under your own account or directly to your workstation with the following command:
+
 `git clone https://github.com/bubblecloud/ilves-seed.git`
 
 ## Configure
@@ -35,14 +37,18 @@ Run the main class from the IDE and login to site with default credentials.
 
 `src/main/java/org/bubblecloud/ilves/CustomViewlet`
 
-2. Modify custom localization file to add your own localization key value pairs for english:
+2. Modify localization file to add your own localization key value pairs for english:
 
 `src/main/resources/custom-localization.properties`
 
-3. Modify custom jade template to change the layout of your custom view:
+3. Modify Jade template to change the layout of your custom view:
 
 `src/main/resources/VAADIN/themes/ilves/layouts/custom.jade`
 
-4. Add more views and modify navigation in the Ilves main class:
+4. Modify Sass style sheet to change the look and feel of your site:
+
+`src/main/resources/VAADIN/themes/ilves/styles.sass`
+
+5. Add more views and modify navigation in the Ilves main class:
 
 `src/main/java/org/bubblecloud/ilves/Ilves.java`
