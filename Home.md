@@ -1,4 +1,16 @@
-Welcome to Site Kit Wiki. Site Kit provides simple and fast way to create web sites with authentication (password, OpenId, LDAP), registration, virtual hosting and business web site functionality. If you have any questions or would like to participate in the project please send email to the following address:
+Welcome to Ilves Wiki.
+
+Ilves enables lean Java web development.
+
+Ilves accomplishes this by removing separate web servers, slow code/build/deploy cycles and complicated development frameworks from the equation.
+
+Ilves provides out of box support for virtual hosting, privilege framework, TSL two way authentication, LDAP,
+OpenID and traditional full featured password authentication. Administration user interfaces are provided.
+
+All aspects of Ilves can be customized including navigation, HTML layouts, css, icons, database schema, localizations,
+ user interfaces and configuration files. See tutorials for details.
+
+If you have any questions or would like to participate in the project please send email to the following address:
 
  tommi.s.e.laukkanen@gmail.com
 
