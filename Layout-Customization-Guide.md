@@ -4,7 +4,7 @@ This guide describes how page layouts can be customized. Ilves renders HTML page
 
 To apply your own HTML template you need to write custom View implementation by extending DefaultView:
 
-* [DefaultView.java](https://github.com/tlaukkan/bubblecloud/ilves/blob/master/ilves-vaadin/src/main/java/org/vaadin/addons/sitekit/site/DefaultView.java)
+* [DefaultView.java](https://github.com/bubblecloud/ilves/blob/master/ilves-vaadin/src/main/java/org/vaadin/addons/sitekit/site/DefaultView.java)
 
 You can also use other Vaadin layout classes than CustomLayout:
 * [FixedWidthView.java](https://github.com/bubblecloud/ilves/blob/master/ilves-vaadin/src/main/java/org/vaadin/addons/sitekit/site/FixedWidthView.java)
