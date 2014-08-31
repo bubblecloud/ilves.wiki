@@ -2,7 +2,7 @@ This tutorial describes how to get into hands on development within 5 minutes ti
 
 The tutorial is based on embedded Jetty. For traditional WAR approach see: [[WAR Project Guide]]
 
-## Prepare Database (Optional)
+## Database (Optional)
 
 * Install PostgreSQL (or MySQL) database software if you prefer them instead of HSQL.
 * Create database with owner "site" and password "password".
