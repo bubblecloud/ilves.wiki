@@ -1,6 +1,8 @@
 This tutorial describes how to get into hands on development within 5 minutes time with Ilves.
 
-The tutorial is based on embedded Jetty but you can apply it to Vaadin arcetypes by using `org.vaadin.addons.sitekit.site.DefaultSiteUI` as the Vaadin UI implementation. See: [[WAR Project Guide]]
+The tutorial is based on embedded Jetty but you can apply it to Vaadin arcetypes by using
+
+`org.vaadin.addons.sitekit.site.DefaultSiteUI` as the Vaadin UI implementation. See: [[WAR Project Guide]]
 
 ## Prepare Database (Optional)
 
@@ -9,36 +11,40 @@ The tutorial is based on embedded Jetty but you can apply it to Vaadin arcetypes
 
 ## Clone
 
-'git clone https://github.com/bubblecloud/ilves-seed.git'
+`git clone https://github.com/bubblecloud/ilves-seed.git`
 
 ## Configure
 
 Edit configuration file in the project root and choose configuration for your preferred database:
 
-'site-ext.properties'
+`site-ext.properties`
 
 ## Import
 
-Import the project to the IDE as maven project by choosing the pom.xml in the root folder.
+Import the project to the IDE as maven project by choosing the maven build file in the root folder:
+
+`pom.xml`
 
 ## Verify
 
-Run the src/main/java/org/bubblecloud/ilves/Ilves.java and login to site with default credentials.
+Run the main class from the IDE and login to site with default credentials.
+
+`src/main/java/org/bubblecloud/ilves/Ilves.java`
 
 ## Develop
 
 1. Modify the custom viewlet class to contain your custom Vaadin functionality:
 
-'src/main/java/org/bubblecloud/ilves/CustomViewlet'
+`src/main/java/org/bubblecloud/ilves/CustomViewlet`
 
 2. Modify custom localization file to add your own localization key value pairs for english:
 
-'src/main/resources/custom-localization.properties'
+`src/main/resources/custom-localization.properties`
 
 3. Modify custom jade template to change the layout of your custom view:
 
-'src/main/resources/VAADIN/themes/ilves/layouts/custom.jade'
+`src/main/resources/VAADIN/themes/ilves/layouts/custom.jade`
 
 4. Add more views and modify navigation in the Ilves main class:
 
-'src/main/java/org/bubblecloud/ilves/Ilves.java'
+`src/main/java/org/bubblecloud/ilves/Ilves.java`
