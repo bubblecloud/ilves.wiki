@@ -64,4 +64,4 @@ final Company entity = entityContainer.getEntity(entityGrid.getSelectedItemId())
 
 Example grid usage:
 
-* [CompaniesFlowlet.java](https://github.com/tlaukkan/bubblecloud/ilves/blob/master/ilves-vaadin/src/main/java/org/vaadin/addons/sitekit/viewlet/administrator/company/CompaniesFlowlet.java)
+* [CompaniesFlowlet.java](https://github.com/bubblecloud/ilves/blob/master/ilves-vaadin/src/main/java/org/vaadin/addons/sitekit/viewlet/administrator/company/CompaniesFlowlet.java)
