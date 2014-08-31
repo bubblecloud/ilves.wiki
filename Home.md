@@ -14,6 +14,17 @@ If you have any questions or would like to participate in the project please sen
 
  tommi.s.e.laukkanen@gmail.com
 
+## Stack
+
+1. Java 7
+2. Vaadin framework (web UI framework)
+3. Sass (stylesheet language)
+4. Jade (template engine)
+5. Jetty (embedded web server)
+6. Eclipselink (ORM)
+7. Liquibase (database versioning)
+8. HSQL, PostgreSQL and MySQL (database)
+
 ## Source Code
 Project source codes can be cloned with the following command:
 
