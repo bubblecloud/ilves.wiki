@@ -13,11 +13,28 @@ Clone the seed project either first via github to your own account or directly t
 
 `git clone https://github.com/bubblecloud/ilves-seed.git`
 
-## Configure
+## Configure (Optional)
 
 Edit configuration file in the project root and choose configuration for your preferred database:
 
 `site-ext.properties`
+
+## Build
+
+Build the project:
+
+`mvn clean install'
+
+## Run
+
+Run the project in Windows:
+
+`ilves'
+
+Run the project on Linux and Mac:
+
+'chmod u+x ilves'
+'./ilves'
 
 ## Import
 
