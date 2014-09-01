@@ -38,6 +38,11 @@ chmod u+x ilves
 ./ilves
 ```
 
+View the project in Browser:
+* URL: http://127.0.0.1:8080/
+* Login: "admin@admin.org"
+* Password: "password"
+
 ## Import
 
 Import the project to the IDE as maven project by choosing the maven build file in the root folder:
@@ -46,10 +51,12 @@ Import the project to the IDE as maven project by choosing the maven build file 
 
 ## Verify
 
-Run the main class from the IDE and login to site with default credentials.
+Run the main class from the IDE:
 
 `src/main/java/org/bubblecloud/ilves/Ilves.java`
 
+View the project in Browser:
+* URL: http://127.0.0.1:8080/
 * Login: "admin@admin.org"
 * Password: "password"
 
