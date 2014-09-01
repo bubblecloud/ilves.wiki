@@ -40,8 +40,8 @@ chmod u+x ilves
 
 View the project in Browser:
 * URL: http://127.0.0.1:8080/
-* Login: "admin@admin.org"
-* Password: "password"
+* Login: `admin@admin.org`
+* Password: `password`
 
 ## Import
 
@@ -56,9 +56,9 @@ Run the main class from the IDE:
 `src/main/java/org/bubblecloud/ilves/Ilves.java`
 
 View the project in Browser:
-* URL: http://127.0.0.1:8080/
-* Login: "admin@admin.org"
-* Password: "password"
+* http://127.0.0.1:8080/
+* Login: `admin@admin.org`
+* Password: `password`
 
 ## Develop
 
