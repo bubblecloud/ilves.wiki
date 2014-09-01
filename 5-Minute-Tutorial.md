@@ -33,8 +33,10 @@ Run the project in Windows:
 
 Run the project on Linux and Mac:
 
-'chmod u+x ilves'
-'./ilves'
+```
+chmod u+x ilves
+./ilves
+```
 
 ## Import
 
