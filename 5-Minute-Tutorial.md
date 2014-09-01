@@ -2,16 +2,16 @@ This tutorial describes how to get into development with Ilves in 5 minutes.
 
 The tutorial is based on embedded Jetty. For traditional WAR approach see: [[WAR Project Guide]]
 
-## Database (Optional)
-
-* Install PostgreSQL (or MySQL) database software if you prefer them instead of HSQL.
-* Create database with your chosen owner user name and password.
-
 ## Clone
 
 Clone the seed project either first via github to your own account or directly to your workstation with the following command:
 
 `git clone https://github.com/bubblecloud/ilves-seed.git`
+
+## Database (Optional)
+
+* Install PostgreSQL (or MySQL) database software if you prefer them instead of HSQL.
+* Create database with your chosen owner user name and password.
 
 ## Configure (Optional)
 
