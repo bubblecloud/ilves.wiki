@@ -23,7 +23,7 @@ Edit configuration file in the project root and choose configuration for your pr
 
 Build the project:
 
-`mvn clean install'
+`mvn clean install`
 
 ## Run
 
