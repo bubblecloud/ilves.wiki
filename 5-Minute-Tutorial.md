@@ -29,7 +29,7 @@ Build the project:
 
 Run the project in Windows:
 
-`ilves'
+`ilves`
 
 Run the project on Linux and Mac:
 
