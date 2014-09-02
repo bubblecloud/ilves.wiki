@@ -1,4 +1,4 @@
-This tutorial describes how to get into development with Ilves in 5 minutes.
+This tutorial describes how to get into development with Ilves in 5 minutes and publish the result to Heroku.
 
 The tutorial is based on embedded Jetty. For traditional WAR approach see: [[WAR Project Guide]]
 
@@ -81,3 +81,21 @@ View the project in Browser:
 5. Add more views and modify navigation in the Ilves main class:
 
 `src/main/java/org/bubblecloud/ilves/Ilves.java`
+
+6. Publish to Heroku
+
+Register to Heroku.com.
+
+Install Heroku toolbelt from Heroku.com.
+
+Login to Heroku:
+
+`heroku login`
+
+Create heroku app by executing in your project root:
+
+`heroku create`
+
+After committing and pushing your changes to your master repository you are ready to publish to Heroku:
+
+`git push heroku master`
