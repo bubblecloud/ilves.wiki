@@ -82,20 +82,20 @@ View the project in Browser:
 
 `src/main/java/org/bubblecloud/ilves/Ilves.java`
 
-6. Publish to Heroku
+## Publish to Heroku
 
-Register to Heroku.com.
+1. Register to Heroku.com.
 
-Install Heroku toolbelt from Heroku.com.
+2. Install Heroku toolbelt from Heroku.com.
 
-Login to Heroku:
+3. Login to Heroku from git bash:
 
 `heroku login`
 
-Create heroku app by executing in your project root:
+4. Create heroku app by executing in your project root:
 
 `heroku create`
 
-After committing and pushing your changes to your master repository you are ready to publish to Heroku:
+5. After committing and pushing your changes to your master repository you are ready to publish to Heroku:
 
 `git push heroku master`
