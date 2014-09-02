@@ -2,6 +2,8 @@
 
 Ilves enables lean Java web development. See: [[5 Minute Tutorial]].
 
+Ilves seed project demo is available at: http://ilves.herokuapp.com/
+
 Ilves accomplishes this by removing separate web servers, slow code/build/deploy cycles and complicated development frameworks from the equation.
 
 Ilves provides out of box support for virtual hosting, privilege framework, TSL two way authentication, LDAP,
