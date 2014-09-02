@@ -62,40 +62,40 @@ View the project in Browser:
 
 ## Develop
 
-1. Modify the custom viewlet class to contain your custom Vaadin functionality:
+1) Modify the custom viewlet class to contain your custom Vaadin functionality:
 
 `src/main/java/org/bubblecloud/ilves/CustomViewlet`
 
-2. Modify localization file to add your own localization key value pairs for english:
+2) Modify localization file to add your own localization key value pairs for english:
 
 `src/main/resources/custom-localization.properties`
 
-3. Modify Jade template to change the layout of your custom view:
+3) Modify Jade template to change the layout of your custom view:
 
 `src/main/resources/VAADIN/themes/ilves/layouts/custom.jade`
 
-4. Modify Sass style sheet to change the look and feel of your site:
+4) Modify Sass style sheet to change the look and feel of your site:
 
 `src/main/resources/VAADIN/themes/ilves/styles.sass`
 
-5. Add more views and modify navigation in the Ilves main class:
+5) Add more views and modify navigation in the Ilves main class:
 
 `src/main/java/org/bubblecloud/ilves/Ilves.java`
 
 ## Publish to Heroku
 
-1. Register to Heroku.com.
+1) Register to Heroku.com.
 
-2. Install Heroku toolbelt from Heroku.com.
+2) Install Heroku toolbelt from Heroku.com.
 
-3. Login to Heroku from git bash:
+3) Login to Heroku from git bash:
 
 `heroku login`
 
-4. Create heroku app by executing in your project root:
+4) Create heroku app by executing in your project root:
 
 `heroku create`
 
-5. After committing and pushing your changes to your master repository you are ready to publish to Heroku:
+5) After committing and pushing your changes to your master repository you are ready to publish to Heroku:
 
 `git push heroku master`
