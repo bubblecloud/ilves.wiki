@@ -1,5 +1,7 @@
 This tutorial describes how to get into development with Ilves in 5 minutes and publish the result to Heroku.
 
+Ilves seed project demo is available at: http://ilves.herokuapp.com/
+
 The tutorial is based on embedded Jetty. For traditional WAR approach see: [[WAR Project Guide]]
 
 ## Clone
