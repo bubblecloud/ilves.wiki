@@ -1,16 +1,21 @@
 ## Welcome to Ilves Wiki
 
-Ilves enables lean Java web development. See: [[5 Minute Tutorial]].
+Ilves enables lean Java web development and deployment ([[5 Minute Tutorial]]).
+
+Ilves accomplishes this by:
+* minimizing Zero Sprint length (seed project),
+* accelerating development cycles (embedded web server in Java console application),
+* catering for common web site functionalty (essential core features built in) and
+* enabling one step cloud deployment (support for Heroku cloud).
+
+# Demo
 
 Ilves seed project demo is available at: http://ilves.herokuapp.com/
-
-Ilves accomplishes this by removing separate web servers, slow code/build/deploy cycles and complicated development frameworks from the equation.
 
 Ilves provides out of box support for virtual hosting, privilege framework, TSL two way authentication, LDAP,
 OpenID and traditional full featured password authentication. Administration user interfaces are provided.
 
-All aspects of Ilves can be customized including navigation, HTML layouts, css, icons, database schema, localizations,
- user interfaces and configuration files. See tutorials for details.
+All aspects of Ilves can be customized including navigation, HTML layouts, css, icons, database schema, localizations, user interfaces and configuration files. See tutorials for details.
 
 If you have any questions or would like to participate in the project please send email to the following address:
 
