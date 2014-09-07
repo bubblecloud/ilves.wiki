@@ -22,16 +22,18 @@ Ilves seed project demo is available at: http://ilves.herokuapp.com/
 
 Ilves has out of box support for the following features (all of which have web administration interfaces provided).
 
-# Hosting and Security
+### Hosting and Security
 
 * virtual hosting,
+* user / customer self registration,
+* customer specific user groups with self administration,
 * privilege framework,
 * TSL (SSL) two way authentication,
 * LDAP authentication,
 * OpenID authentication and 
 * traditional full featured password authentication.
 
-# Customization
+### Customization
 
 All aspects of Ilves can be customized including:
 * navigation,
@@ -44,6 +46,11 @@ All aspects of Ilves can be customized including:
 * configuration files. 
 
 See tutorials for details.
+
+### Modules
+
+* Content module with support for Markdown Wiki and binary asset management.
+* Audit log module with API and user interface for managing audit log information.
 
 ## Stack
 
