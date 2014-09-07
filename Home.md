@@ -4,7 +4,7 @@ Welcome, this is official Ilves Wiki. If you have any questions or would like to
 
 tommi.s.e.laukkanen@gmail.com
 
-## Why
+## Why Ilves
 
 Ilves enables lean Java web development and deployment ([[5 Minute Tutorial]]).
 
