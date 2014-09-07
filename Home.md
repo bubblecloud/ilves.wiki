@@ -10,8 +10,8 @@ Ilves enables lean Java web development and deployment ([[5 Minute Tutorial]]).
 
 Ilves accomplishes this by:
 * minimizing Zero Sprint length (seed project),
-* accelerating development cycles (embedded web server in Java console application),
-* catering for common web site functionalty (essential core features built in) and
+* accelerating development cycles (embedded web server),
+* catering for common functionality (built-in features) and
 * enabling one step cloud deployment (support for Heroku cloud).
 
 ## Demo
