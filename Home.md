@@ -18,12 +18,32 @@ Ilves accomplishes this by:
 
 Ilves seed project demo is available at: http://ilves.herokuapp.com/
 
-## Feature Summaryt
+## Feature Summary
 
-Ilves provides out of box support for virtual hosting, privilege framework, TSL two way authentication, LDAP,
-OpenID and traditional full featured password authentication. Administration user interfaces are provided.
+Ilves has out of box support for the following features (all of which have web administration interfaces provided).
 
-All aspects of Ilves can be customized including navigation, HTML layouts, css, icons, database schema, localizations, user interfaces and configuration files. See tutorials for details.
+# Hosting and Security
+
+* virtual hosting,
+* privilege framework,
+* TSL (SSL) two way authentication,
+* LDAP authentication,
+* OpenID authentication and 
+* traditional full featured password authentication.
+
+# Customization
+
+All aspects of Ilves can be customized including:
+* navigation,
+* HTML layouts (JADE),
+* css (SASS),
+* icons,
+* database schema,
+* localizations,
+* user interfaces and 
+* configuration files. 
+
+See tutorials for details.
 
 ## Stack
 
