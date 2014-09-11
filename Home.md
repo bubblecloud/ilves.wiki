@@ -53,6 +53,10 @@ See tutorials for details.
 * Content module with support for Markdown Wiki and binary asset management.
 * Audit log module with API and user interface for managing audit log information.
 
+### Architecture
+
+* Scaling by adding more heroku Web dynos or Amazon virtual machines running ilves.
+
 ## Stack
 
 1. Java 7
