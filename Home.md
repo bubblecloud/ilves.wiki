@@ -13,7 +13,7 @@ Ilves accomplishes this by:
 * accelerating development cycles (embedded web server),
 * catering for common functionality (built-in features),
 * minimizing web UI code complexity (Vaadin framework) and
-* enabling one step cloud deployment (support for Heroku cloud).
+* enabling one step cloud deployment (Heroku).
 
 ## Demo
 
