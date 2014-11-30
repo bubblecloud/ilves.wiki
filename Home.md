@@ -19,6 +19,10 @@ Ilves accomplishes this by:
 
 Ilves seed project demo is available at: http://ilves.herokuapp.com/
 
+# Support
+
+Ilves support discussion group: https://groups.google.com/forum/#!forum/ilves-support
+
 ## Feature Summary
 
 Ilves has out of box support for the following features (all of which have web administration interfaces provided).
