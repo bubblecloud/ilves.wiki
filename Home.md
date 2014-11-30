@@ -19,7 +19,7 @@ Ilves accomplishes this by:
 
 Ilves seed project demo is available at: http://ilves.herokuapp.com/
 
-# Support
+## Support
 
 Ilves support discussion group: https://groups.google.com/forum/#!forum/ilves-support
 
