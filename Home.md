@@ -6,7 +6,7 @@ tommi.s.e.laukkanen@gmail.com
 
 ## Why Ilves
 
-Ilves enables lean Java web development and deployment ([[5 Minute Tutorial]]).
+Ilves enables lean development and deployment of responsive Java web applications ([[5 Minute Tutorial]]).
 
 Ilves accomplishes this by:
 * minimizing Zero Sprint length (seed project),
