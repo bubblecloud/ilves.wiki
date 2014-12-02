@@ -10,7 +10,7 @@ Clone the seed project either first via github to your own account or directly t
 
 ## Database (Optional)
 
-* Install PostgreSQL database software if you prefer them instead of HSQL.
+* Install PostgreSQL database software if you prefer it instead of HSQL.
 * Create database with your chosen owner user name and password.
 
 ## Configure (Optional)
