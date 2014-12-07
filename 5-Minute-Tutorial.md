@@ -76,7 +76,7 @@ View the project in Browser:
 
 4) Add more views and modify navigation in the Ilves main class:
 
-`src/main/java/org/bubblecloud/ilves/Ilves.java`
+`src/main/java/org/bubblecloud/ilves/IlvesMain.java`
 
 ## Publish to Heroku
 
