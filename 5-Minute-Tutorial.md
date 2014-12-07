@@ -70,15 +70,11 @@ View the project in Browser:
 
 `src/main/resources/custom-localization.properties`
 
-3) Modify Jade template to change the layout of your custom view:
-
-`src/main/resources/VAADIN/themes/ilves/layouts/custom.jade`
-
-4) Modify Sass style sheet to change the look and feel of your site:
+3) Modify Sass style sheet to change the look and feel of your site:
 
 `src/main/resources/VAADIN/themes/ilves/styles.sass`
 
-5) Add more views and modify navigation in the Ilves main class:
+4) Add more views and modify navigation in the Ilves main class:
 
 `src/main/java/org/bubblecloud/ilves/Ilves.java`
 
