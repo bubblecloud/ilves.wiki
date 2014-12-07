@@ -62,9 +62,9 @@ View the project in Browser:
 
 ## Develop
 
-1) Modify the custom viewlet class to contain your custom Vaadin functionality:
+1) Modify the WelcomeComponent class to contain your custom Vaadin functionality:
 
-`src/main/java/org/bubblecloud/ilves/CustomViewlet`
+`src/main/java/org/bubblecloud/ilves/WelcomeComponent.java`
 
 2) Modify localization file to add your own localization key value pairs for english:
 
