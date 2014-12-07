@@ -1,6 +1,6 @@
 This guide describes how page layouts can be customized. You can customize the basic page layout by making your own version of DefaultValoView:
 
-* [DefaultValoView.java](https://github.com/bubblecloud/ilves/blob/master/ilves-vaadin/src/main/java/org/vaadin/addons/sitekit/valo/DefaultValoView.java)
+* [DefaultValoView.java](https://github.com/bubblecloud/ilves/blob/master/ilves-vaadin/src/main/java/org/vaadin/addons/sitekit/site/view/DefaultValoView.java)
 
 The view class needs to be set to each page you want to apply it for. All built-in pages default to DefaultValoView.java.
 
