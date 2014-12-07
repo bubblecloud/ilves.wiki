@@ -1,6 +1,6 @@
-## Welcome to Ilves Wiki
+## Welcome to Ilves Framework Wiki
 
-This is official Ilves Wiki. If you have any questions or would like to participate in the project please send email to the following address:
+This is official Ilves Framework Wiki. If you have any questions or would like to participate in the project please send email to the following address:
 
 tommi.s.e.laukkanen@gmail.com
 
