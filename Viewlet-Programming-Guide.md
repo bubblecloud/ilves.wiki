@@ -1,16 +1,2 @@
-This guide describes how to write Viewlets. Viewlet programming is normal Vaadin component development. Viewlets have methods to access Site Kit specific features like viewlet specific configuration, localization and user roles. Viewlet classes inherit 'AbstractViewlet' class which extendeds Vaadin 'CustomComponent' class. Viewlet objects are placed to Ilves views.
+This guide describes how to write Viewlets. Viewlet programming is normal Vaadin component development. You can use Vaadin components directly instead of Viewlets. Viewlets have methods to access Ilves specific features like viewlet specific configuration, localization and user roles. Viewlet classes inherit 'AbstractViewlet' class which extendeds Vaadin 'CustomComponent' class. Viewlet objects are placed to Ilves pages.
 
-The viewlet configuration is set when defining viewlet descriptor for the view:
-
-```
-viewDescriptor.setViewletClass("logo", ImageViewlet.class, "logo.png");
-```
-
-The viewlet configuration can be accessed as follows:
-```
-final String logoImageThemeFileName = getViewletDescriptor().getConfiguration();
-```
-
-See the following class for example implementation:
-
-* [ImageViewlet.java](https://github.com/bubblecloud/ilves/blob/master/ilves-vaadin/src/main/java/org/vaadin/addons/sitekit/viewlet/anonymous/ImageViewlet.java)
