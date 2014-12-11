@@ -74,7 +74,7 @@ View the project in Browser:
 
 `src/main/resources/VAADIN/themes/ilves/styles.sass`
 
-4) Add more views and modify navigation in the Ilves main class:
+4) Add more pages and modify navigation in the Ilves main class:
 
 `src/main/java/org/bubblecloud/ilves/IlvesMain.java`
 
