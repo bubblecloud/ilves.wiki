@@ -25,7 +25,9 @@ Ilves support discussion group: https://groups.google.com/forum/#!forum/ilves-su
 
 ## Feature Summary
 
-Ilves has out of box support for the following features (all of which have web administration interfaces provided).
+Ilves has out of box support for the following features (all of which have web administration interfaces provided). If you do not see the feature you are looking for please post it as enhancement request to issues:
+
+https://github.com/bubblecloud/ilves/issues
 
 ### Hosting and Security
 
