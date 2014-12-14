@@ -30,6 +30,7 @@ Ilves has out of box support for the following features (all of which have web a
 ### Hosting and Security
 
 * virtual hosting,
+* analytics (Google Analytics),
 * user / customer self registration,
 * customer specific user groups with self administration,
 * privilege framework,
