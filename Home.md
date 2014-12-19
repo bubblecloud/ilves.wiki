@@ -36,6 +36,8 @@ https://github.com/bubblecloud/ilves/issues
 * user / customer self registration,
 * customer specific user groups with self administration,
 * privilege framework,
+* audit trail,
+* service layer access controls,
 * TSL (SSL) two way authentication,
 * LDAP authentication,
 * OpenID authentication and 
