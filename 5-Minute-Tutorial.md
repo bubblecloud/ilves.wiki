@@ -8,6 +8,10 @@ Clone the seed project either first via github to your own account or directly t
 
 `git clone https://github.com/bubblecloud/ilves-seed.git`
 
+You can alternatively use WAR seed project in which case follow the guide in project README file to build and execute the project:
+
+`https://github.com/bubblecloud/ilves-war-seed`
+
 ## Database (Optional)
 
 * Install PostgreSQL database software if you prefer it instead of HSQL.
