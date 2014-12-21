@@ -9,7 +9,7 @@ tommi.s.e.laukkanen@gmail.com
 Ilves enables lean development and deployment of responsive Java web applications ([[5 Minute Tutorial]]).
 
 Ilves accomplishes this by:
-* minimizing Zero Sprint length (seed project),
+* minimizing Zero Sprint length (recommended embedded jetty and WAR seed projects),
 * accelerating development cycles (embedded web server),
 * catering for common functionality (built-in features),
 * minimizing web UI code complexity (Vaadin framework) and
