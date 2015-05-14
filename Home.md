@@ -41,7 +41,8 @@ https://github.com/bubblecloud/ilves/issues
 * service layer access controls,
 * TSL (SSL) two way authentication,
 * LDAP authentication,
-* OpenID authentication and 
+* OpenID authentication,
+* OAuth authentication and 
 * traditional full featured password authentication.
 
 ### Customization
