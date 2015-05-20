@@ -42,8 +42,9 @@ https://github.com/bubblecloud/ilves/issues
 * TSL (SSL) two way authentication,
 * LDAP authentication,
 * OpenID authentication,
-* OAuth authentication and 
-* traditional full featured password authentication.
+* OAuth authentication,
+* traditional full featured password authentication and
+* GoogleAuthenticator two factor authentication.
 
 ### Customization
 
