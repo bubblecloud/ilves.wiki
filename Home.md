@@ -40,11 +40,12 @@ https://github.com/bubblecloud/ilves/issues
 * audit trail,
 * service layer access controls,
 * TSL (SSL) two way authentication,
+* Universal Second Factor (FIDO / U2F) authentication,
+* GoogleAuthenticator two factor authentication,
 * LDAP authentication,
 * OpenID authentication,
 * OAuth authentication,
-* traditional full featured password authentication and
-* GoogleAuthenticator two factor authentication.
+* and traditional full featured password authentication.
 
 ### Customization
 
