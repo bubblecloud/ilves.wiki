@@ -60,7 +60,7 @@ Run the main class from the IDE:
 `src/main/java/org/bubblecloud/ilves/Ilves.java`
 
 View the project in Browser:
-* http://127.0.0.1:8080/
+* https://127.0.0.1:8443/
 * Login: `admin@admin.org`
 * Password: `password`
 
